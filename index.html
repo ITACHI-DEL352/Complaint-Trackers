@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Complaint</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Customer Complaint</h1>
+    <p>Tell customer service what went wrong.</p>
+    <form id="entry">
+      <label for="name">Customer name</label>
+      <input id="name" name="name" placeholder="e.g. Musa" required>
+      <label for="issue">Describe the issue</label>
+      <textarea id="issue" name="issue" required></textarea>
+      <button>Submit complaint</button>
+    </form>
+    <h2>Check a complaint</h2>
+    <label for="ref">Reference</label>
+    <input id="ref" placeholder="e.g. CMP-001">
+    <button type="button" id="search">Search</button>
+    <p id="result" role="status"></p>
+    <h2>Staff: all complaints</h2>
+    <input id="password" type="password" placeholder="Staff password">
+    <button type="button" id="load">Show complaints</button>
+    <ul id="list"></ul>
+  </main>
+</body>
+</html>
